@@ -1,0 +1,25 @@
+body{
+	     text-align:center; 
+		 margin:300px;
+	     background-image:url("jobPortal.jpeg");
+		 background-size:cover;
+}
+
+
+h2{
+	
+	      font-weight:bold;
+	      color:black;
+		  background-color: skyblue;
+		  width:550px;
+		  border: 2px solid black;
+}
+
+div{
+	
+	  
+	  height: 150px;
+	  width:550px;
+	  border: 2px solid black;
+	  background-color: pink;	  
+}

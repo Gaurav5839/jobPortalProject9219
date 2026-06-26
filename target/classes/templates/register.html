@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="https://www.thymeleaf.org/">
+<head>
+	   <title>register page</title>
+	   <link rel="stylesheet" href="registerStyle.css">
+	      
+</head>
+
+<body>
+	  
+	    <h1>Registration Form</h1>
+		
+		<div th:if="${sucsesMsg}">
+					  <h1 style="color:green" th:text="${sucsesMsg}"> </h1>
+				</div>
+				
+				
+				<div th:if="${errorMsg}">
+					 <h1 style="color:red" th:text="${errorMsg}"> </h1>
+			    </div>
+						
+		
+		<form th:action="@{/registerForm}" th:object="${user}" method="post">
+		    Name: <input type="text" th:field="*{name}"/>
+			       <br> </br>
+			Email: <input type="text" th:field="*{email}"/>
+			         <br> </br>
+			Password: <input type="password" th:field="*{password}"/>
+			          <br> </br>
+			PhoneNumber: <input type="text" th:field="*{phoneno}"/>
+			         <br> </br>
+			Gender: <input type="radio" th:field="*{gender}" value="male"/>Male<input type="radio" th:field="*{gender}" value="female"/>Female 
+			          <br> </br>
+			JobType:<select th:field="*{jobType}"> 
+			               <option value="Web Developer">Web Developer</option> 
+			               <option value="App Developer">App Developer</option> 
+					       <option value="Business Development">Business Development</option>    
+			       </select> 	 
+				   <br> </br>
+				 <button type="submit">Register</button>  
+		</form>
+
+</body>		

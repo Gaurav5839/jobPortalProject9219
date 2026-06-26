@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Resume Upload</title>
+	<link rel="stylesheet"  href="resumeStyle.css">
+</head>
+<body>
+
+<h2>Upload Resume</h2>
+
+<!-- Success Message -->
+<div th:if="${success}" style="color: green; font-weight: bold;">
+    <p th:text="${success}"></p>
+</div>
+
+<!-- Error Message -->
+<div th:if="${error}" style="color: red; font-weight: bold;">
+    <p th:text="${error}"></p>
+</div>
+
+<form action="/uploadResume" method="post" enctype="multipart/form-data">
+
+    <label>Email:</label>
+    <input type="email" name="email" required> <br><br>
+
+    <label>Upload Resume (PDF/DOC):</label>
+    <input type="file" name="resume" required> <br><br>
+
+    <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
